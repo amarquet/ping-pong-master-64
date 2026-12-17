@@ -4,6 +4,8 @@ A table tennis game built to Commodore 64 limits, playable in the browser.
 
 **Play it:** https://amarquet.github.io/ping-pong-master-64/
 
+**Also here: the 3D version**, in the style of the Nintendo 64, with low-polygon players, a moving camera, sampled music and an announcer: https://amarquet.github.io/ping-pong-master-64/n64/
+
 ## What it emulates
 
 - 320x200 screen with a border, the 16-colour palette
